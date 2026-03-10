@@ -1,4 +1,4 @@
-package gestorasientos;
+package examentema3;
 
 import java.util.Scanner;
 import  java.util.Arrays;
@@ -75,6 +75,7 @@ public class GestorAsientos {
 			
 		} while (opcion != 7);
 		
+		//Cerramos el escáner
 		sc.close();
 	}
 
